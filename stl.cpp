@@ -149,16 +149,16 @@ int main(){
 
 
 //queue
-// queue<string>s;
-// s.push("anmol");
-// s.push("sharma");
-// s.push("from");
-// s.push("meerut");
-// cout<<s.front()<<endl;
-// cout<<s.size()<<endl;
-// s.pop();
-// cout<<s.front()<<endl;;
-// cout<<s.size()<<endl;;
+// queue<string>q;
+// q.push("anmol");
+// q.push("sharma");
+// q.push("from");
+// q.push("meerut");
+// cout<<q.front()<<endl;
+// cout<<q.size()<<endl;
+// q.pop();
+// cout<<q.front()<<endl;;
+// cout<<q.size()<<endl;;
 
 
 
